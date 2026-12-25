@@ -65,6 +65,9 @@ jobs:
       - name: Lint
         run: bun run lint
 
+      - name: Lint Mermaid diagrams
+        run: bun run lint:mermaid
+
       - name: Build vscode-plugin
         run: bun run --filter @indexion/vscode-plugin build
 
