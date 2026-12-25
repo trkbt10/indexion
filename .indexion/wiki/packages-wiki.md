@@ -16,7 +16,7 @@ graph TD
 
     subgraph "Pages"
         layout --> explorer["ExplorerPage<br/>File similarity explorer"]
-        layout --> graph["GraphPage<br/>3D dependency graph (Three.js)"]
+        layout --> graph_page["GraphPage<br/>3D dependency graph (Three.js)"]
         layout --> wiki["WikiPage<br/>Auto-generated documentation"]
         layout --> settings["SettingsPage"]
     end
@@ -36,7 +36,7 @@ graph TD
     end
 
     explorer --> client
-    graph --> client
+    graph_page --> client
     wiki --> client
     kgf_block --> kgf_highlight
     kgf_highlight --> kgf_tokenizer["cmd/kgf-tokenizer (WASM/JS)"]
